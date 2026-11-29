@@ -1,5 +1,5 @@
 {
- "generated_at": 1795947577.187697,
+ "generated_at": 1795947607.2127924,
  "public_view": true,
  "rows": [
   {
@@ -252,12 +252,12 @@
    "expected": 100,
    "checkpoint_step": 20000,
    "audited": false,
-   "updated_at": 1795947558.3690572,
+   "updated_at": 1795947598.6527922,
    "title": "Hammer-on-Nail · π0.5 全参微调",
    "family": "π0.5 · 全参微调",
    "task_label": "Hammer-on-Nail",
    "connection": "online",
-   "live_groups": 8,
+   "live_groups": 4,
    "training": [
     {
      "current": 20000,
@@ -292,9 +292,9 @@
     {
      "name": "xArm7",
      "expected": 20,
-     "completed": 12,
-     "accepted": 12,
-     "grasp": 8,
+     "completed": 16,
+     "accepted": 16,
+     "grasp": 11,
      "grasp_unknown": 0,
      "hang_unknown": 0,
      "place": 0,
@@ -303,9 +303,9 @@
     {
      "name": "Kinova",
      "expected": 20,
-     "completed": 12,
-     "accepted": 12,
-     "grasp": 10,
+     "completed": 16,
+     "accepted": 16,
+     "grasp": 13,
      "grasp_unknown": 0,
      "hang_unknown": 0,
      "place": 0,
@@ -314,13 +314,13 @@
     {
      "name": "Sawyer",
      "expected": 20,
-     "completed": 8,
-     "accepted": 8,
-     "grasp": 6,
+     "completed": 16,
+     "accepted": 16,
+     "grasp": 12,
      "grasp_unknown": 0,
      "hang_unknown": 0,
      "place": 0,
-     "task_success": 3
+     "task_success": 4
     }
    ],
    "note": "Franka100 · 单卡 batch size 32 · 五种机械臂各 20 场，沿用任务的物理成功判据。",
@@ -2236,7 +2236,7 @@
    "checkpoint_step": 50000,
    "audited": false,
    "thread_metric": false,
-   "updated_at": 1795947562.6309385,
+   "updated_at": 1795947593.8124735,
    "title": "Franka100 咖啡机 · AffGoalDP-Win3x3-Sparse · 相对 TCP · Obs2 / H16 / Exec8 · Min-Max / DDPM",
    "family": "AffGoalDP-Win3x3-Sparse · 相对 TCP · Obs2 / H16 / Exec8 · Min-Max / DDPM",
    "task_label": "咖啡机放杯",
@@ -8222,7 +8222,7 @@
    "state": "trained",
    "task": "pick_factory_peg_insert",
    "expected": null,
-   "updated_at": 1795947572.5354958,
+   "updated_at": 1795947602.5327432,
    "title": "插销入孔 · 独立视觉头",
    "family": "AURA 装配 · 四项任务独立视觉头",
    "task_label": "插销入孔",
@@ -8243,7 +8243,7 @@
    "state": "trained",
    "task": "pick_factory_gear_mesh",
    "expected": null,
-   "updated_at": 1795947572.5354958,
+   "updated_at": 1795947602.5327432,
    "title": "齿轮啮合 · 独立视觉头",
    "family": "AURA 装配 · 四项任务独立视觉头",
    "task_label": "齿轮啮合",
@@ -8264,7 +8264,7 @@
    "state": "trained",
    "task": "pick_usb_insert_laptop",
    "expected": null,
-   "updated_at": 1795947572.5354958,
+   "updated_at": 1795947602.5327432,
    "title": "USB 插入 · 独立视觉头",
    "family": "AURA 装配 · 四项任务独立视觉头",
    "task_label": "USB 插入",
@@ -8285,7 +8285,7 @@
    "state": "trained",
    "task": "pick_hammer_place_on_nail",
    "expected": null,
-   "updated_at": 1795947572.5354958,
+   "updated_at": 1795947602.5327432,
    "title": "锤头对准钉帽 · 独立视觉头",
    "family": "AURA 装配 · 四项任务独立视觉头",
    "task_label": "锤头对准钉帽",
@@ -9092,7 +9092,7 @@
    "task": "hang_cup",
    "expected": 100,
    "audited": true,
-   "updated_at": 1795947572.491665,
+   "updated_at": 1795947602.4938526,
    "title": "DINOv2-B/14＋ACT · 时间集成",
    "family": "ACT时间集成重测 · 原始RGB ACT配置",
    "task_label": "挂杯",
@@ -9171,7 +9171,7 @@
    "task": "hang_cup",
    "expected": 100,
    "audited": true,
-   "updated_at": 1795947572.5007946,
+   "updated_at": 1795947602.5030668,
    "title": "原始 ResNet18 编码器＋ACT · 时间集成",
    "family": "ACT时间集成重测 · 原始RGB ACT配置",
    "task_label": "挂杯",
@@ -10864,205 +10864,205 @@
  "completion_estimates": {
   "pi05_assembly_24_104_20261126_hammer": {
    "evaluation": {
-    "finish_at": 1795948142.7746186
+    "finish_at": 1795947855.2591805
    }
   }
  },
  "feeds": {
   "数据源 1": {
-   "age_seconds": 832848.4883234501,
+   "age_seconds": 832878.5134189129,
    "error": null
   },
   "数据源 2": {
-   "age_seconds": 4.441242218017578,
+   "age_seconds": 4.465879201889038,
    "error": null
   },
   "数据源 3": {
-   "age_seconds": 4.674281358718872,
+   "age_seconds": 4.694193601608276,
    "error": null
   },
   "数据源 4": {
-   "age_seconds": 4.679511785507202,
+   "age_seconds": 4.70171332359314,
    "error": null
   },
   "数据源 5": {
-   "age_seconds": 4.724066257476807,
+   "age_seconds": 4.747642517089844,
    "error": null
   },
   "数据源 6": {
-   "age_seconds": 1.4361155033111572,
+   "age_seconds": 1.4612722396850586,
    "error": null
   },
   "数据源 7": {
-   "age_seconds": 8.286948204040527,
+   "age_seconds": 8.31438422203064,
    "error": null
   },
   "数据源 8": {
-   "age_seconds": 4.685053586959839,
+   "age_seconds": 4.70784592628479,
    "error": null
   },
   "数据源 9": {
-   "age_seconds": 3.3267416954040527,
+   "age_seconds": 3.3547728061676025,
    "error": null
   },
   "数据源 10": {
-   "age_seconds": 3.3290016651153564,
+   "age_seconds": 3.359480381011963,
    "error": null
   },
   "数据源 11": {
-   "age_seconds": 7.86999249458313,
+   "age_seconds": 7.903051376342773,
    "error": null
   },
   "数据源 12": {
-   "age_seconds": 0.15970921516418457,
+   "age_seconds": 0.17638254165649414,
    "error": null
   },
   "数据源 13": {
-   "age_seconds": 4.652201175689697,
+   "age_seconds": 4.680049180984497,
    "error": null
   },
   "数据源 14": {
-   "age_seconds": 7.860904693603516,
+   "age_seconds": 7.890606641769409,
    "error": null
   },
   "数据源 15": {
-   "age_seconds": 4.179168701171875,
+   "age_seconds": 4.211576223373413,
    "error": null
   },
   "数据源 16": {
-   "age_seconds": 2.4205963611602783,
+   "age_seconds": 2.437763214111328,
    "error": null
   },
   "数据源 17": {
-   "age_seconds": 269797.6873142719,
+   "age_seconds": 269827.7124097347,
    "error": "暂未更新"
   },
   "数据源 18": {
-   "age_seconds": 269797.54556679726,
+   "age_seconds": 269827.57066226006,
    "error": "暂未更新"
   },
   "数据源 19": {
-   "age_seconds": 871883.3412435055,
+   "age_seconds": 871913.3663389683,
    "error": null
   },
   "数据源 20": {
-   "age_seconds": 863432.7887604237,
+   "age_seconds": 863462.8138558865,
    "error": null
   },
   "数据源 21": {
-   "age_seconds": 848944.5259799957,
+   "age_seconds": 848974.5510754585,
    "error": null
   },
   "数据源 22": {
-   "age_seconds": 842565.3869307041,
+   "age_seconds": 842595.4120261669,
    "error": null
   },
   "数据源 23": {
-   "age_seconds": 842521.1588456631,
+   "age_seconds": 842551.1839411259,
    "error": null
   },
   "数据源 24": {
-   "age_seconds": 786733.6179347038,
+   "age_seconds": 786763.6430301666,
    "error": null
   },
   "数据源 25": {
-   "age_seconds": 729061.2377984524,
+   "age_seconds": 729091.2628939152,
    "error": null
   },
   "数据源 26": {
-   "age_seconds": 767158.4153130054,
+   "age_seconds": 767188.4404084682,
    "error": null
   },
   "数据源 27": {
-   "age_seconds": 762838.7625384331,
+   "age_seconds": 762868.7876338959,
    "error": null
   },
   "数据源 28": {
-   "age_seconds": 728617.1224491596,
+   "age_seconds": 728647.1475446224,
    "error": null
   },
   "数据源 29": {
-   "age_seconds": 600378.9116766453,
+   "age_seconds": 600408.9367721081,
    "error": null
   },
   "数据源 30": {
-   "age_seconds": 586449.7416334152,
+   "age_seconds": 586479.766728878,
    "error": null
   },
   "数据源 31": {
-   "age_seconds": 576376.430441618,
+   "age_seconds": 576406.4555370808,
    "error": null
   },
   "数据源 32": {
-   "age_seconds": 563460.423514843,
+   "age_seconds": 563490.4486103058,
    "error": null
   },
   "数据源 33": {
-   "age_seconds": 740072.7449250221,
+   "age_seconds": 740102.7700204849,
    "error": null
   },
   "数据源 34": {
-   "age_seconds": 738519.2599337101,
+   "age_seconds": 738549.2850291729,
    "error": null
   },
   "数据源 35": {
-   "age_seconds": 687270.5865921974,
+   "age_seconds": 687300.6116876602,
    "error": null
   },
   "数据源 36": {
-   "age_seconds": 679401.3858566284,
+   "age_seconds": 679431.4109520912,
    "error": null
   },
   "数据源 37": {
-   "age_seconds": 646620.1624181271,
+   "age_seconds": 646650.1875135899,
    "error": null
   },
   "数据源 38": {
-   "age_seconds": 4.729226589202881,
+   "age_seconds": 3.79292631149292,
    "error": null
   },
   "数据源 39": {
-   "age_seconds": 608708.3592598438,
+   "age_seconds": 608738.3843553066,
    "error": null
   },
   "数据源 40": {
-   "age_seconds": 650137.3172800541,
+   "age_seconds": 650167.3423755169,
    "error": null
   },
   "数据源 41": {
-   "age_seconds": 682738.2198560238,
+   "age_seconds": 682768.2449514866,
    "error": null
   },
   "数据源 42": {
-   "age_seconds": 13.774288892745972,
+   "age_seconds": 12.80190396308899,
    "error": null
   },
   "数据源 43": {
-   "age_seconds": 581661.5044128895,
+   "age_seconds": 581691.5295083523,
    "error": null
   },
   "数据源 44": {
-   "age_seconds": 465192.4003162384,
+   "age_seconds": 465222.4254117012,
    "error": null
   },
   "数据源 45": {
-   "age_seconds": 824291.85937047,
+   "age_seconds": 824321.8844659328,
    "error": null
   },
   "数据源 46": {
-   "age_seconds": 806742.9699904919,
+   "age_seconds": 806772.9950859547,
    "error": null
   },
   "数据源 47": {
-   "age_seconds": 455967.6049964428,
+   "age_seconds": 455997.6300919056,
    "error": "暂未更新"
   },
   "数据源 48": {
-   "age_seconds": 288149.1035490036,
+   "age_seconds": 288179.1286444664,
    "error": null
   },
   "数据源 49": {
-   "age_seconds": 17.98128318786621,
+   "age_seconds": 7.849627733230591,
    "error": null
   }
  }
